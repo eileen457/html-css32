@@ -1,0 +1,149 @@
+
+@media(prefers-reduced-motion: no-preference){* {
+  scroll-behavior: smooth;
+}}
+
+body{
+  background-color:lightgrey;
+}
+
+#header{
+  display:flex;
+  justify-content:space-between;/*Los elementos de los extremos se pegan por completo a las paredes del contenedor. Todo el espacio sobrante se reparte únicamente en los huecos del medio.*/
+
+
+  flex-wrap: wrap; 
+ 
+}
+
+nav > ul { /* > significa estrictamente "hijo directo" solo espacio significa "cualquier descendiente" */
+  display: flex;
+  justify-content: space-evenly;/*El navegador calcula el espacio disponible y lo divide de forma que todos los huecos midan exactamente lo mismo, incluyendo el espacio antes del primer elemento y el espacio después del último.*/
+}
+
+nav > ul > li{
+list-style:none;
+margin:5px;
+}
+
+nav > ul > li > a{
+  text-decoration:none;
+  color:black;
+}
+
+nav > ul > li:hover{
+  background-color:grey;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:20px; /* para separar cuando esta en column*/
+  margin-bottom:70px;
+}
+
+#fom > h1{
+  text-align:center; /* El texto se mueve al centro de la pantalla align-items cuando hay in display: flex o grid*/
+  justify-content:center;
+  font-size:30px;
+}
+
+#fom > form > #email{
+padding: 4px 90px 4px 10px;
+}
+
+#fom > form > #submit{
+  background-color:yellow;
+  border:yellow;
+  font-weight: bold;
+  font-size:17px;
+  padding:10px;
+
+  transition: background-color 0.5s;
+
+}
+
+#fom > form > #submit:hover{
+  background-color: orange;
+}
+
+
+#features{
+    margin-bottom:70px;
+}
+
+
+#features > .a{
+    display: flex;
+    align-items: center;
+}
+#features > .a::before{
+   margin: 0px 10px 0px 0px;
+   font-size: 60px;
+} 
+
+#features > .x::before{
+    content:"🔥";
+}
+
+#features > .b::before{
+    content:"🚛";
+}
+
+#features > .c::before{
+    content:"🔋";
+}
+
+#vid{
+    margin-bottom:70px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+#price{
+  display:flex;
+  flex-wrap: wrap;       /* Permite que bajen si no caben en celulares */
+  align-items: stretch;  /* ESTO obliga a que todas tengan la misma altura */
+  gap: 20px;
+  margin-bottom:70px;
+
+
+  text-align:center;
+}
+
+#opcion1, #opcion2, #opcion3{
+    border:1px solid black;
+    padding: 10px 20px; 
+    flex: 1;               /* Hace que todas tengan el mismo ancho */
+    background:white;
+    border-radius:3px;
+}
+
+#opcion1 > input, #opcion2 > input, #opcion3 > input{
+    background-color: gold;
+    border:gold;
+    padding:6px 16px;
+}
+
+#opcion1>input:hover, #opcion2>input:hover, #opcion3>input:hover{
+    cursor:pointer;
+}
+
+
+footer{
+  background-color:grey;
+  color:white;
+  text-align:right;
+  padding:20px;
+}
+
+footer > a{
+  color:white;
+  text-decoration:none;
+}
+
+footer > a:hover{
+  color:blue;
+}
